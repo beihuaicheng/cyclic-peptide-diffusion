@@ -1,0 +1,15 @@
+{
+  "rdkit": "2022.09.5",
+  "files": {
+    "data/external/candidates.csv": "5048346b7b5331c597b4e7218158fa6dc17a2c40c3b1785f91c9849f395c9fa7",
+    "data/external/prepared/excluded_conflicting_replicates.csv": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "data/external/prepared/manifest.json": "f661c9f17438085407df7d7c08be5672679289a34c0ae9117263ccec9b615ed8",
+    "data/external/prepared/train.csv": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "data/external/prepared/val.csv": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "data/id/manifest.json": "548e47e8aa6570a7831d8842bf22cc1af2dfccb16c23d0e0b7275f93324081c7",
+    "data/id/test_smiles.csv": "6ed70aaaa4772df481db06aa388dfd9721becd3e600ef6739e0c2c9e71f38d40",
+    "data/id/train.csv": "b001a560f8bbf6759c17d90deef14df937332b21881450507d1a092b9cd0734c",
+    "data/id/val.csv": "4f5005ee2d4aacad8ad8b7688285fb728f46eec8a08f0181d3adc1c3bbfeb308",
+    "historical_config.json": "48e5f87e473d25bbe07d2d8f1913f7363d8ef9c6dbf0a9c1cb07373d6599f713"
+  }
+}

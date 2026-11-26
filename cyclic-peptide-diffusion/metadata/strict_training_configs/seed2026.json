@@ -1,0 +1,23 @@
+{
+  "hidden": 96,
+  "depth": 3,
+  "denoiser_hidden": 128,
+  "time_dim": 32,
+  "diffusion_steps": 200,
+  "sampling_steps": 50,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "epochs": 200,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "eval_every": 5,
+  "patience_evaluations": 12,
+  "validation_samples": 128,
+  "seed": 2026,
+  "evaluation_seed": 1729,
+  "selection_metric": "crps",
+  "device": "cpu",
+  "threads": 2,
+  "deterministic": true
+}

@@ -1,0 +1,26 @@
+{
+  "7": {
+    "checkpoint_sha256": "4551af99bab6598e33261f01eef401b5016178f16e789d0bfe38c974f3213dad",
+    "mae_mean": 0.4156038464324458,
+    "crps": 0.29078025968664023,
+    "n_pairs": 143
+  },
+  "42": {
+    "checkpoint_sha256": "3e8c93f6d5982235f25dc8001d28d012e690e0898102fe24e44018e5ed4a7186",
+    "mae_mean": 0.5315310716386755,
+    "crps": 0.37908579400921355,
+    "n_pairs": 143
+  },
+  "123": {
+    "checkpoint_sha256": "def6b8b2fcfd198dd643707aa3a668d93bff0e6e57201e26c218ffe5bab7f975",
+    "mae_mean": 0.45054979318635663,
+    "crps": 0.3412469763525874,
+    "n_pairs": 143
+  },
+  "2026": {
+    "checkpoint_sha256": "9e21314f1a5e81d766cecff8f7aa1cabdfbc3e0a93df9a9339d5bc8fb8297841",
+    "mae_mean": 0.6500839039618214,
+    "crps": 0.46194968910797035,
+    "n_pairs": 143
+  }
+}

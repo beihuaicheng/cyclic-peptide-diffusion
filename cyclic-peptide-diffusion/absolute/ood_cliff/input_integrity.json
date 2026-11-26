@@ -1,0 +1,26 @@
+{
+  "rdkit": "2022.09.5",
+  "files": {
+    "data/cliff/cliff_pairs.csv": "3c0b609aa66d77351f76ff23afec0ddf7d58e74bde12700b364c2bf91c8bb4db",
+    "data/cliff/manifest.json": "40e235d66036d004fba65f52ba453df8981c34dc77909ff77fc92528701e9b95",
+    "data/cliff/test_smiles.csv": "5c866c991d95a0dbd8299d7fdf280d55632f09f4490b19062bf685c1a7353eae",
+    "data/cliff/train.csv": "a898a296ddf9c12fd0bb46214c7aae81328cdcbba2c454da8d49fd2f646e3bc9",
+    "data/cliff/val.csv": "d678cf9c218e6c1e485a293519b50fe77e29ebc6d1fc1542ab542f22f2b3cafd",
+    "data/external/cliff/excluded_conflicts.csv": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "data/external/cliff/excluded_near_heldout_scaffolds.csv": "7133ae0e2b53e772b6609fc62fc5f9f5e6a8829ebf7723b4ecaf2e5309af951b",
+    "data/external/cliff/manifest.json": "cea776c29b42b54838d778bc02a24ff00395f8185c9e93c17e40259aa8006a49",
+    "data/external/cliff/train.csv": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "data/external/cliff/val.csv": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "data/external/ood/excluded_conflicts.csv": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "data/external/ood/excluded_near_heldout_scaffolds.csv": "7133ae0e2b53e772b6609fc62fc5f9f5e6a8829ebf7723b4ecaf2e5309af951b",
+    "data/external/ood/manifest.json": "784ec62c835bb6815b09ff77d3a2c3d3561311a985e2297e581d67b0c7a4bc44",
+    "data/external/ood/train.csv": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "data/external/ood/val.csv": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "data/external/raw.csv": "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51",
+    "data/ood/manifest.json": "af8f7e4f2c75e1061514ed09591b0b032dbdc50636a387723dae2622aceca285",
+    "data/ood/test_smiles.csv": "8513fab3e623fd5111591bea88f7388cc70172e10dfcbb9f2ede6af7f69bda97",
+    "data/ood/train.csv": "f8e2b91a92b60bb2938bb6a3c9dbc98c2487811b8fdbe81365a363eb082953fb",
+    "data/ood/val.csv": "999e3547fb85e935e00cadb4d230bb869701cd4dc648dd976c9d98f2fcf8373c",
+    "historical_config.json": "48e5f87e473d25bbe07d2d8f1913f7363d8ef9c6dbf0a9c1cb07373d6599f713"
+  }
+}

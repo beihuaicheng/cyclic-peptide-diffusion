@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "seeds": [
+    7,
+    42,
+    123,
+    2026
+  ],
+  "device": "cpu",
+  "n_pairs": 143,
+  "draws_per_seed": 256,
+  "aggregation": "single-model mean and sample SD, not a four-model mixture",
+  "metrics": {
+    "mae": {
+      "mean": 0.5119421538048248,
+      "sd": 0.10411045456312641
+    },
+    "crps": {
+      "mean": 0.3682656797891029,
+      "sd": 0.07217517841483406
+    },
+    "coverage90": {
+      "mean": 0.9318181818181819,
+      "sd": 0.03146853146853145
+    },
+    "width90": {
+      "mean": 2.375725107037314,
+      "sd": 0.6593897803116313
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Install PyTorch separately for CPU or CUDA, following README.md.
+numpy==1.26.4
+pandas==2.2.2
+rdkit==2022.9.5

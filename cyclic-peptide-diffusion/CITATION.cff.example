@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+# Complete author identities and publication identifiers, then rename to CITATION.cff.
+# authors:
+#   - family-names: "REPLACE_WITH_REAL_FAMILY_NAME"
+#     given-names: "REPLACE_WITH_REAL_GIVEN_NAMES"
+message: "Cite this software release and the accompanying manuscript. Add the repository URL and archived DOI after publication."
+title: "Conditional diffusion for cyclic peptide permeability prediction and local structural prioritization"
+type: software
+version: 0.1.0
+date-released: 2026-11-26
+abstract: "Graph-conditioned scalar diffusion for absolute PAMPA permeability and antisymmetric paired property differences."
+keywords:
+  - cyclic peptides
+  - permeability
+  - conditional diffusion
+  - matched molecular pairs
+  - uncertainty

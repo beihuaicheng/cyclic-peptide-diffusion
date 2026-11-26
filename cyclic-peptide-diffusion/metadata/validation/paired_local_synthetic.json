@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "data_kind": "synthetic_only_not_PAMPA",
+  "real_PAMPA_training_run": false,
+  "environment": {
+    "python": "3.8.20",
+    "torch": "2.4.1+cu121",
+    "rdkit": "2022.09.5",
+    "numpy": "1.24.4",
+    "pandas": "1.4.4",
+    "cuda_available": true
+  },
+  "checks": {
+    "crps_matches_pairwise_formula": true,
+    "velocity_inverse": true,
+    "enantiomer_atom_features_differ": true,
+    "v2_antisymmetric_denoiser_max_error": 0.0,
+    "v2_paired_sampling_reflection_max_error": 0.0,
+    "local_edit_mappings_preserved": true,
+    "pretraining_purge_removed_heldout_structures": true,
+    "unpurged_pretraining_checkpoint_rejected": true,
+    "pretrained_encoder_loaded": true,
+    "local_pool_initialized_from_global_pool": true,
+    "local_condition_direction_reversal_max_error": 2.384185791015625e-07,
+    "local_condition_symmetric_reversal_max_error": 2.384185791015625e-07,
+    "synthetic_v2_two_epoch_training_completed": true,
+    "training_report_marks_local_edits": true,
+    "training_did_not_evaluate_test": true,
+    "validation_crps_finite": true,
+    "evaluation_marks_local_edits": true,
+    "v2_encoder_receives_nonzero_gradient": true,
+    "pretrained_training_completed": true,
+    "encoder_frozen_then_unfrozen": true,
+    "downstream_checkpoint_records_pretraining": true
+  }
+}

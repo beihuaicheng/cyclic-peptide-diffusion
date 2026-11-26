@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "strict_all_state_tensors_equal": true,
+  "sampled_predictions_equal": true,
+  "encoder_denoiser_mean_head_gradients": true,
+  "normalization_mismatch_rejected": true,
+  "architecture_mismatch_rejected": true,
+  "test_evaluated": false
+}

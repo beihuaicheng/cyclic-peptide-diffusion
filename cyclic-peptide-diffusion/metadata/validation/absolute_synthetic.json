@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "data_kind": "synthetic_not_PAMPA",
+  "one_epoch_training": true,
+  "complete_state_transfer": true,
+  "checkpoint_reload": true,
+  "finite_predictive_samples": true
+}

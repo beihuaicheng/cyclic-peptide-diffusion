@@ -1,0 +1,11 @@
+name: cyclic-diffusion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.2.2
+      - rdkit==2022.9.5
+# Then install torch==2.8.0 using the CPU/cu129 command in README.md.

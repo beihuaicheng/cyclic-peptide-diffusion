@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "data_kind": "synthetic_only_not_PAMPA",
+  "real_PAMPA_training_run": false,
+  "real_CSV_adapter_validated": false,
+  "environment": {
+    "python": "3.8.20",
+    "torch": "2.4.1+cu121",
+    "rdkit": "2022.09.5",
+    "numpy": "1.24.4",
+    "pandas": "1.4.4",
+    "cuda_available": true
+  },
+  "checks": {
+    "crps_matches_pairwise_formula": true,
+    "velocity_inverse": true,
+    "enantiomer_atom_features_differ": true,
+    "equivalent_smiles_encoding_max_error": 8.940696716308594e-08,
+    "antisymmetric_denoiser_max_error": 0.0,
+    "paired_sampling_reflection_max_error": 0.0,
+    "oracle_sampler_max_error": 2.2351741790771484e-08,
+    "rule_split_zero_molecule_overlap": true,
+    "rule_split_zero_rule_overlap": true,
+    "unverified_data_requires_opt_in": true,
+    "synthetic_component_counts": {
+      "train": 21,
+      "val": 9,
+      "test": 6,
+      "excluded": 0
+    },
+    "component_zero_molecule_overlap": true,
+    "synthetic_two_epoch_training_completed": true,
+    "training_did_not_evaluate_test": true,
+    "test_evaluation_locked": true,
+    "validation_crps_finite": true,
+    "checkpoint_reload_and_new_pair_prediction": true,
+    "scale_fitted_on_training_only": true,
+    "encoder_receives_nonzero_gradient": true
+  }
+}

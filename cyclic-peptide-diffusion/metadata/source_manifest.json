@@ -1,0 +1,680 @@
+[
+  {
+    "path": "paired_global/run.py",
+    "source": "server_strict_frozen_restore_20261125/inference/run.py",
+    "sha256": "71a47a31f49123acd06eff9ba1f38ea33e3f550022e0e3c250025e7a39525cba",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/cdd/__init__.py",
+    "source": "server_strict_frozen_restore_20261125/inference/cdd/__init__.py",
+    "sha256": "f64ef4c316e2d812a61adca558b08bd6b3a07d73b54ddefa76010969584dfbc6",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/cdd/model.py",
+    "source": "server_strict_frozen_restore_20261125/inference/cdd/model.py",
+    "sha256": "a550b4f7ab224c59afebd810c3d2243dfba2b7642a663b765970bb73338dffcb",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/cdd/engine.py",
+    "source": "server_strict_frozen_restore_20261125/inference/cdd/engine.py",
+    "sha256": "6518e9323a468aea01e6f3e8fd4e705610efab654a3e37a83771369cf53727ee",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/cdd/data.py",
+    "source": "server_strict_frozen_restore_20261125/inference/cdd/data.py",
+    "sha256": "0b31523bc7d617fd818b9b8d8e6c18dcf304399b1d9d93252f35b75e21506464",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/tests/smoke_test.py",
+    "source": "cyclic_delta_diffusion/tests/smoke_test.py",
+    "sha256": "7c1818bd2b0cb04af4b73ec0a1071a8fad5f2aeb2c42bbae0cc4b3c6c8c9ed15",
+    "resource": "code"
+  },
+  {
+    "path": "paired_global/configs/v1.json",
+    "source": "cyclic_delta_diffusion/configs/v1.json",
+    "sha256": "1ddf4e1b86ab7bdc0d9324ca30fabac5294526dab9041afd289d076e1017f51b",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/run.py",
+    "source": "cyclic_delta_diffusion_v2/run.py",
+    "sha256": "0629b878eaf7e3fc3a47422f1cd31898d229ec0cd22367bb8048676db08b2cc7",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/cdd/__init__.py",
+    "source": "cyclic_delta_diffusion_v2/cdd/__init__.py",
+    "sha256": "f64ef4c316e2d812a61adca558b08bd6b3a07d73b54ddefa76010969584dfbc6",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/cdd/model.py",
+    "source": "cyclic_delta_diffusion_v2/cdd/model.py",
+    "sha256": "47075c28a52c5bb0e7b1c10d970e08d2c36e9c301a4343c0e21cc3d5b18b9af9",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/cdd/engine.py",
+    "source": "cyclic_delta_diffusion_v2/cdd/engine.py",
+    "sha256": "121ba153accb83f85864f9ef6ac88cd3fb1c6ec3b7060111ba1af40dc37b93ae",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/cdd/data.py",
+    "source": "cyclic_delta_diffusion_v2/cdd/data.py",
+    "sha256": "9092278c4f5a50de6e81cc8635260505978f4fa806d82e48e0906392825349b4",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/cdd/pretraining.py",
+    "source": "cyclic_delta_diffusion_v2/cdd/pretraining.py",
+    "sha256": "27b1fac40a722e31766ad7e2b7a99a586dd7e248c7e78662cbf3b89868fd3005",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/tests/smoke_test.py",
+    "source": "cyclic_delta_diffusion_v2/tests/smoke_test.py",
+    "sha256": "17cd512d1b3316c1554f165a4191b123d37051e8df3c60e785c0f4ed049aa6c7",
+    "resource": "code"
+  },
+  {
+    "path": "paired_local/configs/v2_local_edit.json",
+    "source": "cyclic_delta_diffusion_v2/configs/v2_local_edit.json",
+    "sha256": "4288babb1113dc8e0a3a38d900aff512f554a35d0b05afc9ac968fef1ee5d30c",
+    "resource": "code"
+  },
+  {
+    "path": "configs/paired_strict_reference.json",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed7/config.json",
+    "sha256": "9401a971ef7137108c5fd1062f2d472b7b97fae2d22d6d40f6a17ec5fc4033c2",
+    "resource": "code"
+  },
+  {
+    "path": "metadata/strict_checkpoint_identity.json",
+    "source": "server_strict_frozen_restore_20261125/strict_frozen_identity.json",
+    "sha256": "c640e82e8868a1d31997fb673f0c536f4470842b3f4b49dfb45924c00c65e7f7",
+    "resource": "code"
+  },
+  {
+    "path": "metadata/paper_reference_metrics.csv",
+    "source": "strict_calibration_completion_20261125/summary_statistics.csv",
+    "sha256": "f70583bf6504a984b15a4112e6dc7630efac2b2c1da8cd4361ebb5e1c7a1c653",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/run_task_pretrain.py",
+    "source": "server_multicyc_task_pretrain_v1/run_task_pretrain.py",
+    "sha256": "480b172ae06c6665120fbbafea536edd4292150f9346172226eacf9bfc4562f3",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/run_continue.py",
+    "source": "server_multicyc_task_pretrain_v1/run_continue.py",
+    "sha256": "becca309856c9114a63322cc61dac917fc7f4d2553b79fa2b2e6b93c6cea7932",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/run_test.py",
+    "source": "server_multicyc_task_pretrain_v1/run_test.py",
+    "sha256": "5f21d3f74bf19ebd3dc0e86d80e5688c8947022ab577d4e569e77ee2a46a5598",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/ensemble.py",
+    "source": "server_multicyc_task_pretrain_v1/ensemble.py",
+    "sha256": "4fe4e1d05c99d53f29efdc4877c17935504f5ea3aee3fde8239a4b44e336e055",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/prepare_external.py",
+    "source": "server_multicyc_task_pretrain_v1/prepare_external.py",
+    "sha256": "f2d047a0cb2bd93668a262485da2ae1de31e8d9a58054aaf8a4ce57e2cad636c",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/check_transfer.py",
+    "source": "server_multicyc_task_pretrain_v1/check_transfer.py",
+    "sha256": "d133646953c7e2a3d7baec2b35d93402dd4ed9ce622414809ae774ac54c0a1c5",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/historical_config.json",
+    "source": "server_multicyc_task_pretrain_v1/historical_config.json",
+    "sha256": "48e5f87e473d25bbe07d2d8f1913f7363d8ef9c6dbf0a9c1cb07373d6599f713",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/input_integrity.json",
+    "source": "server_multicyc_task_pretrain_v1/input_integrity.json",
+    "sha256": "29226d7e106763e2f68bf9fde6c7394ac762e468c0dbff0f0f338a0f8de44966",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/mcdb/engine.py",
+    "source": "server_multicyc_task_pretrain_v1/mcdb/engine.py",
+    "sha256": "97ac922b3ef65311da09d2af326d4a78a794e42f39f37a40f911e72b35832466",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/mcdb/model.py",
+    "source": "server_multicyc_task_pretrain_v1/mcdb/model.py",
+    "sha256": "438189effc79fcb47a044ee8b2e2689da2c64fe23880e8bfb3a580000c887d70",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/mcdb/pretrained.py",
+    "source": "server_multicyc_task_pretrain_v1/mcdb/pretrained.py",
+    "sha256": "7b66b160b2729f6b39d1b2d13d6ce1420780b445ace2c13963577fa72232fa7a",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/mcdb/__init__.py",
+    "source": "server_multicyc_task_pretrain_v1/mcdb/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/id/data/external/candidates.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/external/candidates.csv",
+    "sha256": "5048346b7b5331c597b4e7218158fa6dc17a2c40c3b1785f91c9849f395c9fa7",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/external/prepared/excluded_conflicting_replicates.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/external/prepared/excluded_conflicting_replicates.csv",
+    "sha256": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/external/prepared/manifest.json",
+    "source": "server_multicyc_task_pretrain_v1/data/external/prepared/manifest.json",
+    "sha256": "f661c9f17438085407df7d7c08be5672679289a34c0ae9117263ccec9b615ed8",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/external/prepared/train.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/external/prepared/train.csv",
+    "sha256": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/external/prepared/val.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/external/prepared/val.csv",
+    "sha256": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/id/manifest.json",
+    "source": "server_multicyc_task_pretrain_v1/data/id/manifest.json",
+    "sha256": "548e47e8aa6570a7831d8842bf22cc1af2dfccb16c23d0e0b7275f93324081c7",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/id/test_smiles.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/id/test_smiles.csv",
+    "sha256": "6ed70aaaa4772df481db06aa388dfd9721becd3e600ef6739e0c2c9e71f38d40",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/id/train.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/id/train.csv",
+    "sha256": "b001a560f8bbf6759c17d90deef14df937332b21881450507d1a092b9cd0734c",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/data/id/val.csv",
+    "source": "server_multicyc_task_pretrain_v1/data/id/val.csv",
+    "sha256": "4f5005ee2d4aacad8ad8b7688285fb728f46eec8a08f0181d3adc1c3bbfeb308",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/run_benchmarks.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/run_benchmarks.py",
+    "sha256": "5e5c1355e6f29d3f510ebf54707a3680d20a0c82e8108a1060fee4c7615e3f01",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/evaluate_test.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/evaluate_test.py",
+    "sha256": "950ad689fbadac54781c0b68916bdbf09c6b0c96d272e413b3451535cf6b865a",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/ensemble.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/ensemble.py",
+    "sha256": "4fe4e1d05c99d53f29efdc4877c17935504f5ea3aee3fde8239a4b44e336e055",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/test_helpers.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/test_helpers.py",
+    "sha256": "c641f76a75bc1e43b7a7f08e46a2a4fa8a78f76fd94fea348bec18ddf1316257",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/prepare_sources.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/prepare_sources.py",
+    "sha256": "a5d6adce19badd2dbc7d29e3fce73f1f359da5b070f06896db65eac0090c3fd9",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/historical_config.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/historical_config.json",
+    "sha256": "48e5f87e473d25bbe07d2d8f1913f7363d8ef9c6dbf0a9c1cb07373d6599f713",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/input_integrity.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/input_integrity.json",
+    "sha256": "bc4c0c023eccd0178b39b659cd207ec67fa6f67cdeaae7c3ab6c0fb9a5c45413",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/mcdb/engine.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/mcdb/engine.py",
+    "sha256": "17e1ff6230439ea71d84d3aaac57c690508ccd30ad25a75de91222a6acb972c8",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/mcdb/model.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/mcdb/model.py",
+    "sha256": "438189effc79fcb47a044ee8b2e2689da2c64fe23880e8bfb3a580000c887d70",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/mcdb/pretrained.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/mcdb/pretrained.py",
+    "sha256": "7b66b160b2729f6b39d1b2d13d6ce1420780b445ace2c13963577fa72232fa7a",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/mcdb/__init__.py",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/mcdb/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resource": "code"
+  },
+  {
+    "path": "absolute/ood_cliff/data/cliff/cliff_pairs.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/cliff/cliff_pairs.csv",
+    "sha256": "3c0b609aa66d77351f76ff23afec0ddf7d58e74bde12700b364c2bf91c8bb4db",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/cliff/manifest.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/cliff/manifest.json",
+    "sha256": "40e235d66036d004fba65f52ba453df8981c34dc77909ff77fc92528701e9b95",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/cliff/test_smiles.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/cliff/test_smiles.csv",
+    "sha256": "5c866c991d95a0dbd8299d7fdf280d55632f09f4490b19062bf685c1a7353eae",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/cliff/train.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/cliff/train.csv",
+    "sha256": "a898a296ddf9c12fd0bb46214c7aae81328cdcbba2c454da8d49fd2f646e3bc9",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/cliff/val.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/cliff/val.csv",
+    "sha256": "d678cf9c218e6c1e485a293519b50fe77e29ebc6d1fc1542ab542f22f2b3cafd",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/cliff/excluded_conflicts.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/cliff/excluded_conflicts.csv",
+    "sha256": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/cliff/excluded_near_heldout_scaffolds.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/cliff/excluded_near_heldout_scaffolds.csv",
+    "sha256": "7133ae0e2b53e772b6609fc62fc5f9f5e6a8829ebf7723b4ecaf2e5309af951b",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/cliff/manifest.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/cliff/manifest.json",
+    "sha256": "cea776c29b42b54838d778bc02a24ff00395f8185c9e93c17e40259aa8006a49",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/cliff/train.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/cliff/train.csv",
+    "sha256": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/cliff/val.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/cliff/val.csv",
+    "sha256": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/ood/excluded_conflicts.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/ood/excluded_conflicts.csv",
+    "sha256": "e3637ea1cacba932f44faaff5d2284dac5fe71c752e48a29be2df9f48042adbc",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/ood/excluded_near_heldout_scaffolds.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/ood/excluded_near_heldout_scaffolds.csv",
+    "sha256": "7133ae0e2b53e772b6609fc62fc5f9f5e6a8829ebf7723b4ecaf2e5309af951b",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/ood/manifest.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/ood/manifest.json",
+    "sha256": "784ec62c835bb6815b09ff77d3a2c3d3561311a985e2297e581d67b0c7a4bc44",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/ood/train.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/ood/train.csv",
+    "sha256": "38e153057fd5f736fe58c07ee0feae550a2be653fa450c2eb8a6f8edd2060fd2",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/ood/val.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/ood/val.csv",
+    "sha256": "0e3a75a3ad49ae5e966aa79984736ebb24f76341e3c9a3b3290d168c4771f780",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/external/raw.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/external/raw.csv",
+    "sha256": "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/ood/manifest.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/ood/manifest.json",
+    "sha256": "af8f7e4f2c75e1061514ed09591b0b032dbdc50636a387723dae2622aceca285",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/ood/test_smiles.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/ood/test_smiles.csv",
+    "sha256": "8513fab3e623fd5111591bea88f7388cc70172e10dfcbb9f2ede6af7f69bda97",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/ood/train.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/ood/train.csv",
+    "sha256": "f8e2b91a92b60bb2938bb6a3c9dbc98c2487811b8fdbe81365a363eb082953fb",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/data/ood/val.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/data/ood/val.csv",
+    "sha256": "999e3547fb85e935e00cadb4d230bb869701cd4dc648dd976c9d98f2fcf8373c",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/test_data/integrity.json",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/test_data/integrity.json",
+    "sha256": "b50150848bd7e3cea6ccf354cf1f640f31f23a00e6b4a26902f8baa1aa062d3e",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/test_data/cliff/test.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/test_data/cliff/test.csv",
+    "sha256": "c09a192f0e5ed5ab4ce69b4ba14b52b0e1b7fc7cfe6491eeeee6d5f35a6af38e",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/ood_cliff/test_data/ood/test.csv",
+    "source": "server_multicyc_ood_cliff_pretrain_v2/test_data/ood/test.csv",
+    "sha256": "af71a348daaf499d9782a043b8c8ba9c7342a1d3c143fba307976b888fc1c24f",
+    "resource": "assets"
+  },
+  {
+    "path": "absolute/id/test_data/test.csv",
+    "source": "server_multicyc_aux_ssl_v1/data/id/test.csv",
+    "sha256": "b633dc8b8f40947cd6744dabddd2af571a92d5fdec73e6a5bce02f9a87db7c04",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/excluded.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/excluded.csv",
+    "sha256": "bf27efd477f391872cf3749359be5752782543073a13b7ae8275abb97633d7ce",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/manifest.json",
+    "source": "server_strict_frozen_restore_20261125/prepared/manifest.json",
+    "sha256": "57f8b0d85db1533a80950cd4419e4986e79d133c5aa85e8913affbbf0b03a865",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/pairs_all.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/pairs_all.csv",
+    "sha256": "94bf3843a0e2cf182938125ac4dd4018a1eb22ee52f7f58c1f34b469926d759e",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/test.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/test.csv",
+    "sha256": "a81b5381c16fc67ca748c246422f44dcb7b3588be32b31d9fd6b1c11e4c42173",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/test_molecules.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/test_molecules.csv",
+    "sha256": "12417d4019604fd79f6c5ce2e8984d29350e70ef4d2e808293864184e3d5a555",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/test_pairs.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/test_pairs.csv",
+    "sha256": "a81b5381c16fc67ca748c246422f44dcb7b3588be32b31d9fd6b1c11e4c42173",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/train.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/train.csv",
+    "sha256": "c483618a8a948cdcdbdd86dc78cdcf7356baff527f4e0c205735ed7028d81afb",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/train_molecules.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/train_molecules.csv",
+    "sha256": "542051a703001d9ed20e64fee872db343214c06a1fde7ad1cb79bd68b8d3f79e",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/train_pairs.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/train_pairs.csv",
+    "sha256": "c483618a8a948cdcdbdd86dc78cdcf7356baff527f4e0c205735ed7028d81afb",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/val.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/val.csv",
+    "sha256": "3446ca9fd10e644239851076452da0f3235148e38a4f1e215280f7c91dce73ea",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/val_molecules.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/val_molecules.csv",
+    "sha256": "81025e00fd4601e4cd3324461020bd672d5e38eeb6d8520af5b0145f20ec6659",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_strict/val_pairs.csv",
+    "source": "server_strict_frozen_restore_20261125/prepared/val_pairs.csv",
+    "sha256": "3446ca9fd10e644239851076452da0f3235148e38a4f1e215280f7c91dce73ea",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/excluded.csv",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/excluded.csv",
+    "sha256": "6c4d9060d71181224c246fe9ac2980363f2d0f40b14ed1b189a8cf61e484a4e3",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/manifest.json",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/manifest.json",
+    "sha256": "5aa333f18b85d0168b8c72559cda8562fe2667160ee5251943a2506fb3aa93ef",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/pairs_all.csv",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/pairs_all.csv",
+    "sha256": "afa509abc841fe9530f57f1e68b4da130b10a7b9327aa8e4123ed1cd610520c9",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/test.csv",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/test.csv",
+    "sha256": "279c9f107f5591565887c092ea4bf502d0d59d38178840db210f5f6c683522dd",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/train.csv",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/train.csv",
+    "sha256": "81bf4f83c2d1a523d18cfef79d6ada537ec9cf8c2f6bc141ae6e1b6617285c9f",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_overlap/val.csv",
+    "source": "cyclic_delta_diffusion/data/prepared_v1/val.csv",
+    "sha256": "443fc94766124732aea813503342c4b2a0e2a65929c9c376c9bed19ee24afd6b",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/data_manifest.json",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/data_manifest.json",
+    "sha256": "c2a7b04f8529b19dd04098d0bd9e17647180f3a609c07dc96b31758a42dd3fa8",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/excluded.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/excluded.csv",
+    "sha256": "bf27efd477f391872cf3749359be5752782543073a13b7ae8275abb97633d7ce",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/manifest.json",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/manifest.json",
+    "sha256": "c2a7b04f8529b19dd04098d0bd9e17647180f3a609c07dc96b31758a42dd3fa8",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/pairs_all.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/pairs_all.csv",
+    "sha256": "94bf3843a0e2cf182938125ac4dd4018a1eb22ee52f7f58c1f34b469926d759e",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/test.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/test.csv",
+    "sha256": "a81b5381c16fc67ca748c246422f44dcb7b3588be32b31d9fd6b1c11e4c42173",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/test_molecules.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/test_molecules.csv",
+    "sha256": "12417d4019604fd79f6c5ce2e8984d29350e70ef4d2e808293864184e3d5a555",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/test_pairs.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/test_pairs.csv",
+    "sha256": "a81b5381c16fc67ca748c246422f44dcb7b3588be32b31d9fd6b1c11e4c42173",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/train.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/train.csv",
+    "sha256": "c483618a8a948cdcdbdd86dc78cdcf7356baff527f4e0c205735ed7028d81afb",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/train_molecules.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/train_molecules.csv",
+    "sha256": "542051a703001d9ed20e64fee872db343214c06a1fde7ad1cb79bd68b8d3f79e",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/train_pairs.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/train_pairs.csv",
+    "sha256": "c483618a8a948cdcdbdd86dc78cdcf7356baff527f4e0c205735ed7028d81afb",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/val.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/val.csv",
+    "sha256": "3446ca9fd10e644239851076452da0f3235148e38a4f1e215280f7c91dce73ea",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/val_molecules.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/val_molecules.csv",
+    "sha256": "81025e00fd4601e4cd3324461020bd672d5e38eeb6d8520af5b0145f20ec6659",
+    "resource": "assets"
+  },
+  {
+    "path": "data/paired_local_strict/val_pairs.csv",
+    "source": "Strict_Model_Data_Adapter_v1/data/strict_models_v2a/diffusion_v2/val_pairs.csv",
+    "sha256": "3446ca9fd10e644239851076452da0f3235148e38a4f1e215280f7c91dce73ea",
+    "resource": "assets"
+  },
+  {
+    "path": "models/paired_strict/seed7/best.pt",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed7/best.pt",
+    "sha256": "4551af99bab6598e33261f01eef401b5016178f16e789d0bfe38c974f3213dad",
+    "resource": "assets"
+  },
+  {
+    "path": "metadata/strict_training_configs/seed7.json",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed7/config.json",
+    "sha256": "9401a971ef7137108c5fd1062f2d472b7b97fae2d22d6d40f6a17ec5fc4033c2",
+    "resource": "code"
+  },
+  {
+    "path": "models/paired_strict/seed42/best.pt",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed42/best.pt",
+    "sha256": "3e8c93f6d5982235f25dc8001d28d012e690e0898102fe24e44018e5ed4a7186",
+    "resource": "assets"
+  },
+  {
+    "path": "metadata/strict_training_configs/seed42.json",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed42/config.json",
+    "sha256": "b52210b54477b1a067bf5511d8772d5d1dd98becf3a36cdbb550f39df3c3042f",
+    "resource": "code"
+  },
+  {
+    "path": "models/paired_strict/seed123/best.pt",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed123/best.pt",
+    "sha256": "def6b8b2fcfd198dd643707aa3a668d93bff0e6e57201e26c218ffe5bab7f975",
+    "resource": "assets"
+  },
+  {
+    "path": "metadata/strict_training_configs/seed123.json",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed123/config.json",
+    "sha256": "1aa00c055c89a8a6ed5faa5570cfdf97265eadb304ee7e9d73863504a487d039",
+    "resource": "code"
+  },
+  {
+    "path": "models/paired_strict/seed2026/best.pt",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed2026/best.pt",
+    "sha256": "9e21314f1a5e81d766cecff8f7aa1cabdfbc3e0a93df9a9339d5bc8fb8297841",
+    "resource": "assets"
+  },
+  {
+    "path": "metadata/strict_training_configs/seed2026.json",
+    "source": "server_strict_frozen_restore_20261125/frozen_runs/seed2026/config.json",
+    "sha256": "99e4c1a40b4c49cd4c149bd7466fbc8a3880008751aac36eab4b469643118ce2",
+    "resource": "code"
+  }
+]
